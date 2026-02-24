@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35303.130
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EsWindowsForm", "EsWindowsForm\EsWindowsForm.csproj", "{B11E611D-C6C6-4A80-BF72-D6BD76C0CDFE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B11E611D-C6C6-4A80-BF72-D6BD76C0CDFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B11E611D-C6C6-4A80-BF72-D6BD76C0CDFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B11E611D-C6C6-4A80-BF72-D6BD76C0CDFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B11E611D-C6C6-4A80-BF72-D6BD76C0CDFE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2B7D6B3F-EB69-49FD-B4F2-237199D45EBE}
+	EndGlobalSection
+EndGlobal
